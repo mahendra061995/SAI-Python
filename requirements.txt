@@ -1,0 +1,9 @@
+numpy>=1.21
+pandas>=1.3
+netCDF4>=1.5
+matplotlib>=3.4
+scipy>=1.7
+
+# Optional – needed for shapefile overlays in visualizer.py
+# geopandas>=0.10
+# cartopy>=0.20
